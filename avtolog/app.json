@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "AvtoLog",
+    "slug": "avtolog",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      ["expo-location", { "locationWhenInUsePermission": "AvtoLog uporablja lokacijo samo med vožnjo, ki jo izrecno začnete." }]
+    ],
+    "ios": { "supportsTablet": false, "infoPlist": { "NSLocationWhenInUseUsageDescription": "AvtoLog uporablja lokacijo samo med vožnjo, ki jo izrecno začnete." } },
+    "android": { "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"] }
+  }
+}
